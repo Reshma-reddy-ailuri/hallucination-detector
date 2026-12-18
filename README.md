@@ -218,13 +218,23 @@ Uses Gemini's Google Search grounding capability to retrieve additional supporti
 
 ---
 
-## Screenshots
 
-*(Include project screenshots here)*
+## 📸 Application Screenshots
 
-- **Main Audit Dashboard**: `![Audit Dashboard](./assets/dashboard_preview.png)`
-- **Claim Verification Breakdown**: `![Claim Breakdown](./assets/claims_preview.png)`
-- **3D Visualization Dashboard**: `![3D Radar Chart](./assets/radar_preview.png)`
+### 1. Audit & Verification Dashboard
+The main dashboard displays sample document presets, a source document input area, a question field, and an option to analyze claims.
+
+![Audit Dashboard](./assets/dashboard_preview.png)
+
+### 2. Claim Verification & Analysis Results
+Displays the generated response, individual claims categorized as supported or unsupported, along with verification statistics and reliability indicators.
+
+![Claim Verification Results](./assets/claims_preview.png)
+
+### 3. Multi-Dimensional Reliability (3D Matrix)
+An interactive 3D radar visualization comparing language models across five dimensions: Veracity, Reasoning, Speed, Factuality, and Logic. Includes dimension filters and visualization controls.
+
+![Multi-Dimensional Reliability Visualization](./assets/radar_preview.png)
 
 ---
 
